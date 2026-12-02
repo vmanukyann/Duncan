@@ -1,0 +1,22 @@
+{
+  "title": "Duncan Hall Room Pick 2027",
+  "updated": "2026-12-02T19:30:00-05:00",
+  "groups": [
+    { "pick": 1,  "members": ["Liam Carter", "Owen Brooks", "Mateo Ruiz", "Ethan Walsh"], "status": "picked",   "room": "125",  "backups": [] },
+    { "pick": 2,  "members": ["Jack Sullivan", "Noah Kim", "Caleb Price"],                "status": "picked",   "room": "302",  "backups": [] },
+    { "pick": 3,  "members": ["Henry Diaz", "Luke Bennett"],                              "status": "picked",   "room": "145",  "backups": [] },
+    { "pick": 4,  "members": ["Ryan O'Neill", "Sam Patel", "Ben Foster", "Dylan Hayes"],  "status": "picked",   "room": "223",  "backups": [] },
+    { "pick": 5,  "members": ["Aiden Murphy", "Gabe Torres"],                             "status": "picked",   "room": "119",  "backups": [] },
+    { "pick": 6,  "members": ["Cole Jensen", "Max Rivera", "Tyler Nguyen", "Evan Clark"], "status": "picked",   "room": "147",  "backups": [] },
+    { "pick": 7,  "members": ["Will Donovan", "Jake Ramirez", "Nate Fischer", "Sean Lee"],"status": "planning", "room": "146A", "backups": ["148", "151"] },
+    { "pick": 8,  "members": ["Chris Moreno", "Andrew Shaw"],                             "status": "planning", "room": "201",  "backups": ["203"] },
+    { "pick": 9,  "members": ["Matt Gallagher", "Tom Reyes", "Danny Cho", "Kevin Ward"],  "status": "planning", "room": "146A", "backups": ["149", "143"] },
+    { "pick": 10, "members": ["Josh Bishop", "Leo Martin", "Isaac Grant"],                "status": "planning", "room": "307",  "backups": ["139"] },
+    { "pick": 11, "members": ["Patrick Quinn"],                                           "status": "planning", "room": "115",  "backups": ["104", "209"] },
+    { "pick": 12, "members": ["Brendan Kelly", "Marcus Hill", "Jon Avery", "Zach Pope"],  "status": "planning", "room": "125",  "backups": ["322", "320A"] },
+    { "pick": 13, "members": ["Eli Sanders", "Miles Turner"],                             "status": "planning", "room": "227",  "backups": ["220", "218"] },
+    { "pick": 14, "members": ["Adam Price", "Victor Lin", "Joel Barnes", "Kyle Moss"],    "status": "waiting",  "room": "",     "backups": [] },
+    { "pick": 15, "members": ["Theo Grant", "Nico Alvarez"],                              "status": "waiting",  "room": "",     "backups": ["150"] },
+    { "pick": 16, "members": ["Drew Collins"],                                            "status": "planning", "room": "109",  "backups": ["338"] }
+  ]
+}

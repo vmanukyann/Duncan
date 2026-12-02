@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Duncan Hall Room Pick</title>
+  <meta name="description" content="Live 3D map of Duncan Hall room selection: pick order, picked and planned rooms, and what's left.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23d4a017'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='900' font-size='20' text-anchor='middle' fill='%230c2340'%3ED%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three.module.js",
+        "three/addons/": "./vendor/addons/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="app">
+    <main class="stage" id="stage">
+      <div class="toolbar" role="toolbar" aria-label="View controls">
+        <div class="seg" id="floorSeg" aria-label="Floor">
+          <button data-floor="all" class="on">All</button>
+          <button data-floor="1">1</button>
+          <button data-floor="2">2</button>
+          <button data-floor="3">3</button>
+        </div>
+        <div class="seg" id="colorSeg" aria-label="Color mode">
+          <button data-color="avail" class="on">Availability</button>
+          <button data-color="type">Room type</button>
+        </div>
+        <div class="seg" id="viewSeg" aria-label="Camera">
+          <button data-view="orbit" class="on">3D</button>
+          <button data-view="top">Top</button>
+        </div>
+      </div>
+
+      <div class="legend" id="legend"></div>
+      <div class="tooltip" id="tooltip" hidden></div>
+      <aside class="detail" id="detail" hidden></aside>
+      <div class="loading" id="loading">Loading Duncan Hall…</div>
+    </main>
+
+    <section class="sidebar">
+      <header class="head">
+        <div class="brand">
+          <span class="crest">D</span>
+          <div>
+            <h1 id="title">Duncan Hall Room Pick</h1>
+            <p class="updated" id="updated">&nbsp;</p>
+          </div>
+        </div>
+        <div class="badges">
+          <span class="badge source" id="sourceBadge" hidden></span>
+          <button class="badge warn" id="warnBadge" hidden></button>
+        </div>
+        <ul class="warnlist" id="warnList" hidden></ul>
+      </header>
+
+      <button class="clock" id="clock" type="button"></button>
+
+      <div class="left" id="roomsLeft"></div>
+
+      <div class="lottery">
+        <div class="lottery-head">
+          <h2>Lottery</h2>
+          <input id="search" type="search" placeholder="Search name or room" autocomplete="off" aria-label="Search by name or room">
+        </div>
+        <div class="chips" id="filterChips">
+          <button data-filter="all" class="on">All</button>
+          <button data-filter="picked">Picked</button>
+          <button data-filter="planning">Planning</button>
+          <button data-filter="conflict">Conflicts</button>
+        </div>
+        <ol class="groups" id="groupList"></ol>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

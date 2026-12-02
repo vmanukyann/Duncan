@@ -1,0 +1,10 @@
+pick,members,status,room,backups
+1,"Liam Carter; Owen Brooks; Mateo Ruiz; Ethan Walsh",Picked,125,
+2,"Jack Sullivan; Noah Kim; Caleb Price",picked,302,
+3,"Henry Diaz; Luke ""Lucky"" Bennett",picked,145,
+4,"O'Neill, Ryan; Sam Patel; Ben Foster; Dylan Hayes",Planning,146A,"148; 151"
+5,"Gabe Torres; Aiden Murphy; Extra Person",planning,201,203
+6,"Max Rivera
+(note: line break inside a quoted cell)",planning,146a,149
+7,Drew Collins,waiting,,
+7,Chris Moreno,planning,999,"104;209"
